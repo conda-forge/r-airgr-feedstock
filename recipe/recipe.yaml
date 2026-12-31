@@ -12,7 +12,7 @@ source:
   sha256: 7af0d1858a116f7525f2615c392acbd2d91baa6d8df3ba2d667bb2ddb3d8b082
 
 build:
-  number: 0
+  number: 1
   script:
     - if: win
       then: R CMD INSTALL --build . %R_ARGS%
